@@ -1,7 +1,6 @@
 class Sekai < Formula
   desc "Portable local SQLite ontology"
   homepage "https://github.com/Sannrox/sekai-chisei"
-  version "0.2.0"
   license "AGPL-3.0-only"
 
   on_macos do
