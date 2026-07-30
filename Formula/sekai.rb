@@ -1,25 +1,26 @@
 class Sekai < Formula
   desc "Portable local SQLite ontology"
   homepage "https://github.com/Sannrox/sekai-chisei"
+  version "0.2.1"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.0/sekai-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d94f05f24a5978f6983d9a0293305dd9e88b5d9f36a954ec6891dc7653f1a8d1"
+      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.1/sekai-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "e2320730cdf439184117f0abd27c4274ac95bd96fd94abb8096e76e3b04d3181"
     else
-      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.0/sekai-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "84f81ab476a706d3f96ce28f84df472cec83bdda5fd559520a672f0464571e76"
+      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.1/sekai-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "950d1b3d1d72a9f3c6fc7e461def0b58dcff5ffe7959ed66311a88f6d4bd06bd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.0/sekai-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "871baaef53a9915f783a6a984413d4470ed983ee80f2db221fc99ca80f6452d9"
+      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.1/sekai-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6e52ac966e67096667632e9f4bb31c4e37a84b21babeca431ba95b1b065ffa87"
     else
-      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.0/sekai-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fb1895bef5be6ae30a638d559759c341b63c7a32ae7d0e6b22b93da0eaf191f2"
+      url "https://github.com/Sannrox/sekai-chisei/releases/download/v0.2.1/sekai-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dd857b79acf332c8121decd0c702ecf8dd3e42b708a5a9078f5d6d7668f83d9f"
     end
   end
 
